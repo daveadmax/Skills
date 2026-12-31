@@ -50,3 +50,4 @@ Short drift check, only when something looks off: compare the Canva template or 
 - The imprint uses the cover layout.
 - The LinkedIn company page speaks as the firm, in "wir", with no first-person line.
 - New illustrations stay inside the template imagery unless they use the same quiet monochrome ink language.
+- No rounded corners. Radius is `0` in `references/tokens.md`.

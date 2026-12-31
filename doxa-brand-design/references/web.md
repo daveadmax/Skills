@@ -38,4 +38,6 @@ Use only approved pairs from `tokens.md`.
 
 Editorial page, generous whitespace, hairlines instead of card grids. A real grouping surface is allowed for a tool, a form, or a dense comparison.
 
+Radius is `0`. Boxes, cards, shapes, image frames, buttons, table cells, and chart bars have sharp 90° corners. Do not use `border-radius` above 0, and do not use pill buttons.
+
 Logo: dark wordmark on light pages, light wordmark on dark grounds. Minimum height 24 px. Clear space and don'ts are in `logo.md`.

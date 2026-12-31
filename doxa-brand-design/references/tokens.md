@@ -14,7 +14,7 @@ Monochrome carries layout, text, and structure. Terracotta is the only brand acc
 | `white` | `#ffffff` | Content-slide background, text on dark |
 | `paper` | `#f6f6f6` | Email page background; light panel on split slides |
 | `black` | `#000000` | Dark dividers, dark slides |
-| `obsidian` | `#1e1e1e` | Primary text, dark cards |
+| `obsidian` | `#1e1e1e` | Primary text, dark surfaces |
 | `secondary` | `#3d3d3d` | Body text on light grounds |
 | `sand` | `#eae0d5` | Table headers; quiet process step |
 | `border` | `#e8e5e0` | Hairlines and light dividers in email/web |
@@ -146,6 +146,14 @@ Conversion: `pt = px / 2`.
 | Big single KPIs | 100–160 px (50–80 pt) |
 
 Email and web scales live in `email.md` and `web.md`. They use the same families and roles, at reading sizes for those media.
+
+## Radius
+
+| Token | Value | Role |
+|-------|-------|------|
+| `radius` | `0` | Every corner |
+
+DOXA uses no rounded corners. Boxes, cards, shapes, image frames, buttons, table cells, and chart bars always have sharp 90° corners. Radius is `0` on every medium.
 
 ## Spacing
 

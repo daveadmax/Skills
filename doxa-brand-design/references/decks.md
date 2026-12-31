@@ -64,7 +64,7 @@ State these once. Do not restate them in other files.
 ### Optional
 
 - Scale, asymmetry, cropping, and a single oversized number or phrase, when they make the point clearer.
-- A flat surface only when a chart, matrix, or comparison would otherwise be hard to read.
+- A flat surface only when a chart, matrix, or comparison would otherwise be hard to read. That surface, and every box, card, shape, image frame, table cell, and chart bar, uses radius `0` and sharp 90° corners.
 - Italic on one or two key words.
 
 ### Recompose test

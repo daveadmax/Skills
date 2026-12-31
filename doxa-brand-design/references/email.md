@@ -18,6 +18,8 @@ Load `tokens.md` first.
 4. Sections separated by `#e8e5e0`, each with a small uppercase label
 5. Footer: `#1e1e1e` with `#ffffff` or `#eeeded` text
 
+Radius is `0`. The container, buttons, table cells, and any framed image have sharp 90° corners. Set `border-radius: 0`.
+
 GEO Morning Briefing sections, in order: Top Story, Weitere Meldungen, Deep Dive, Quick Tip. Keep those placeholders: `{{DATE}}`, `{{TOP_STORY}}`, `{{TOP_STORY_SOURCES}}`, `{{MORE_NEWS}}`, `{{DEEP_DIVE}}`, `{{QUICK_TIP}}`.
 
 The briefing closes with a next step. Other emails need a next step only when they recommend an action.

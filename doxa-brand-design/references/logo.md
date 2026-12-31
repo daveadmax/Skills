@@ -49,7 +49,7 @@ Nothing enters that field: no headline, no client logo, no hairline, no ink circ
 - Do not recolour it outside the dark and light variants.
 - Do not add shadow, glow, gradient, or transparency.
 - Do not place it on the ink circle, on light-wave imagery, or on a photograph.
-- Do not set it in a box, badge, or pill.
+- Do not set it in a box, badge, or button. Corners stay sharp, radius `0`.
 - Do not rebuild the wordmark in EB Garamond or any other font.
 - Do not lock "Intelligence" into the logo. The line "DOXA Intelligence" may appear as text, separate from the mark.
 

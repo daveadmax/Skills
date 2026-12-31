@@ -32,7 +32,7 @@ Do not use the old terracotta `#e07b54`, gold `#b8860b`, or any green/emerald ac
 - Small terracotta text and links use `#9f4f46`.
 - Chart colours stay inside charts, legends, and direct labels. They are not decorative fills and not status colours.
 - Sand `#eae0d5` is a header or quiet surface. Text on sand is `obsidian` or `black`.
-- Status colours are **TODO**. Until David sets them, mark status with a word or symbol plus `obsidian` / `terracotta-dark`, not with a chart colour.
+- Status colours are listed below. They are not chart series. Every status also carries a symbol.
 
 ## Approved contrast pairs
 
@@ -84,6 +84,21 @@ Large text means at least 18 pt regular or 14 pt bold. On a 1920×1080 Canva sli
 
 Captions and metadata on light grounds use `#3d3d3d`, not `#787777` or `#99968f`.
 
+## Status colours
+
+Use these in tables and scorecards. Pair every status with its symbol. Colour alone is not enough.
+
+| Status | Hex | Symbol | On `#ffffff` | On `#eeeded` |
+|--------|-----|--------|--------------|--------------|
+| Positive | `#4f735e` | ▲ | 5.32:1 | 4.55:1 |
+| Negative | `#9f4f46` | ▼ | 5.70:1 | 4.88:1 |
+| Neutral | `#3a4f5c` | → | 8.56:1 | 7.33:1 |
+| Watch | `#8a5a32` | ! | 5.85:1 | 5.01:1 |
+
+On sand `#eae0d5`, sage is 4.09:1 and terracotta-dark is 4.38:1. There, keep the value in `#1e1e1e` and put the status colour on the symbol only.
+
+`#8a5a32` is a status colour only. It is not a brand accent and not a chart series.
+
 ## Charts
 
 Chart marks need at least 3:1 against the slide background, or markers / direct labels.
@@ -104,9 +119,9 @@ This palette is not certified colour-blind safe. Terracotta and sage sit on a re
 | Role | Decks (Canva) | Fallback |
 |------|---------------|----------|
 | Headlines, KPI figures | EB Garamond | Georgia, Times New Roman, serif |
-| Body, labels, tables, footers | Sofia Sans | Source Sans 3, Segoe UI, Helvetica, Arial, sans-serif |
+| Body, labels, tables, footers | Sofia Sans | Inter, Source Sans 3, Segoe UI, Helvetica, Arial, sans-serif |
 
-Website body font is still Inter. That is an open decision for David; see `web.md`. Do not change the live site from this skill.
+Sofia Sans is the body font for decks, web, and email. Inter is a fallback only. The live website still ships Inter and needs to be switched; see `web.md`.
 
 ### Weight
 
@@ -122,7 +137,8 @@ Conversion: `pt = px / 2`.
 
 | Element | Size |
 |---------|------|
-| Cover / divider titles | up to ~120 px (60 pt). Live template cover is ~139 px bold — **TODO** for David |
+| Cover titles | 112–140 px (56–70 pt), bold. Default 139 px, matching the live template |
+| Divider titles | 64–88 px (32–44 pt). A short divider line may go up to about 96 px |
 | Slide titles | 64–88 px (32–44 pt) |
 | Body | 24–30 px (12–15 pt) |
 | Tables | ≥ 20 px (10 pt) |
@@ -146,6 +162,4 @@ Email container width and padding live in `email.md`.
 
 ## Logo
 
-File observed in the template: `Doxa_V2_1c_b.svg`, placed small.
-
-**TODO:** light and dark variants, minimum size, clear space, and when the wordmark sits top-centre versus bottom-right. Until then, copy the placement from the matching slide in `EAHSE3B10UE`. Do not invent a lockup.
+Binding logo rules live in `logo.md`. Deck placement uses the 74 × 26 px wordmark from the template.

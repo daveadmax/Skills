@@ -39,7 +39,7 @@ Email clients often drop webfonts. Specify the brand font first, then a fallback
 - Headlines: `'EB Garamond', Georgia, 'Times New Roman', serif`
 - Body: `'Sofia Sans', Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif`
 
-**TODO:** David still needs to decide the website body font. Email may keep Inter as the first fallback until Sofia Sans is confirmed for non-deck media.
+Sofia Sans is the body font. Inter is the first fallback, because many email clients will not load Sofia Sans.
 
 Reading sizes:
 
@@ -47,7 +47,3 @@ Reading sizes:
 - Body: 15 px, line-height about 1.65
 - Labels: 11 px, uppercase, tracked
 - Footer: 12 px
-
-## Can't Eat Money
-
-The current GEO template still carries a sub-footer line for Can't Eat Money. **TODO:** David decides whether that line stays, and how the two brands relate. Do not add Can't Eat Money to other emails until that is decided.

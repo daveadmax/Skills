@@ -30,6 +30,7 @@ Short drift check, only when something looks off: compare the Canva template or 
 | Website, landing page, web mockup | `references/web.md` |
 | HTML email, including the GEO briefing | `references/email.md` |
 | GEO Morning Briefing HTML | `templates/geo-briefing-email.html` plus `references/email.md` |
+| Logo, clear space, co-branding | `references/logo.md` |
 | LinkedIn posts or David's personal voice | `../doxa-linkedin-voice/SKILL.md` — not this skill |
 
 ## Tone
@@ -39,14 +40,13 @@ Short drift check, only when something looks off: compare the Canva template or 
 - German as the base language; English terms stay where they are the working vocabulary (GEO, Agentic RAG).
 - Recommendations, closing slides, and newsletters need a next step. Other pieces do not need a "do this today" line.
 
-## Open decisions for David
+## Decided defaults
 
-Leave these marked **TODO**. Do not invent the missing rules.
-
-- Website body font: the live site still uses Inter. Decks use Sofia Sans. Decide whether the website follows Sofia Sans.
-- Logo usage: light/dark variants, minimum size, clear space. Current template practice is noted in `references/decks.md`.
-- Client co-branding, including the AOK logo.
-- Relation of DOXA Intelligence to Can't Eat Money.
-- Status colours for tables and scorecards.
-- Whether the empty black last page of the current brand-template copy should become the imprint slide.
-- Cover title size: the working scale allows up to ~120 px; the live template cover title is ~139 px bold.
+- Website body font is Sofia Sans, same as decks. Inter remains only as a fallback. The live site still needs to be switched.
+- Logo rules are binding in `references/logo.md`.
+- DOXA stands alone. No second brand appears in DOXA materials.
+- Status colours are set in `references/tokens.md` and always paired with a symbol.
+- Cover titles follow the live template: about 139 px, bold.
+- The imprint uses the cover layout.
+- The LinkedIn company page speaks as the firm, in "wir", with no first-person line.
+- New illustrations stay inside the template imagery unless they use the same quiet monochrome ink language.

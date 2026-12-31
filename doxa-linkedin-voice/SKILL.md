@@ -28,7 +28,7 @@ Use when the speaker is DOXA Intelligence, not David.
 - A recommendation or closing post needs a next step. A short observation does not.
 - No "Link in Bio", no "Jetzt buchen".
 
-**TODO:** David to confirm whether the company page may use any first-person line, or stays fully institutional.
+The company page stays fully institutional. No first-person line, no "ich". The firm speaks as "wir". David's personal "ich" belongs on his own profile, not on the DOXA page.
 
 ## David's personal voice
 
@@ -142,11 +142,10 @@ Approved shape from 09.06.26:
 3. Bridge to the present
 4. „Im Klartext:“
 5. DOXA Intelligence in one or two concrete sentences
-6. Can't Eat Money in one sentence
-7. What drives him
-8. Short invitation: „Wenn du Lust hast, über Schablonen hinauszudenken: Lass uns reden.“
+6. What drives him
+7. Short invitation: „Wenn du Lust hast, über Schablonen hinauszudenken: Lass uns reden.“
 
-Weave Mercedes-Benz / Interbrand Top 10 in as narrative, not as an award list. Keep „Kreativität, Strategie und Technologie“ only as his own phrase. Can't Eat Money keeps that casing.
+Weave Mercedes-Benz / Interbrand Top 10 in as narrative, not as an award list. Keep „Kreativität, Strategie und Technologie“ only as his own phrase.
 
 ## Checklist
 
